@@ -1,0 +1,2555 @@
+# Copyright (C) 2026 LightSpeed
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-17 08:53+0000
+"Project-Id-Version: Medical Academic 1.0.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/ma-theme\n"
+"X-Domain: ma-theme\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:3
+#: patterns/footer.php:38
+msgid "Medical Academic"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css:4
+msgid "https://example.com/theme"
+msgstr ""
+
+#. Description of the theme
+#: style.css:7
+msgid "A block based these for the MA society"
+msgstr ""
+
+#. Author of the theme
+#: style.css:5
+msgid "LightSpeed"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css:6
+msgid "https://lightspeedwp.agency"
+msgstr ""
+
+#: functions.php:124
+msgid "Medical Academic Hero"
+msgstr ""
+
+#: functions.php:125
+msgid "Medical Academic About"
+msgstr ""
+
+#: functions.php:126
+msgid "Medical Academic Contact"
+msgstr ""
+
+#: functions.php:127
+msgid "Medical Academic Call to Action"
+msgstr ""
+
+#: functions.php:128
+msgid "Medical Academic Gallery"
+msgstr ""
+
+#: functions.php:129
+msgid "Medical Academic Team"
+msgstr ""
+
+#: inc/block-patterns.php:21
+msgid "Hero Section"
+msgstr ""
+
+#: inc/block-patterns.php:22
+msgid "A large hero section with heading, text, and button."
+msgstr ""
+
+#: inc/block-patterns.php:56
+msgid "Call to Action"
+msgstr ""
+
+#: inc/block-patterns.php:57
+msgid "A call to action section with heading and button."
+msgstr ""
+
+#: inc/block-patterns.php:91
+msgid "Team Section"
+msgstr ""
+
+#: inc/block-patterns.php:92
+msgid "A team section with multiple team member cards."
+msgstr ""
+
+#: inc/block-styles.php:23
+msgid "Outline"
+msgstr ""
+
+#: inc/block-styles.php:31
+msgid "Ghost"
+msgstr ""
+
+#: inc/block-styles.php:40
+msgid "Modern"
+msgstr ""
+
+#: inc/block-styles.php:49
+msgid "Shadow"
+msgstr ""
+
+#: inc/block-styles.php:57
+msgid "Border"
+msgstr ""
+
+#: inc/block-styles.php:66
+msgid "Rounded"
+msgstr ""
+
+#: inc/block-styles.php:75
+msgid "Gradient"
+msgstr ""
+
+#. translators: 1: Deprecated function name, 2: Version number
+#: inc/deprecation.php:39
+#, php-format
+msgid "%1$s is deprecated since version %2$s."
+msgstr ""
+
+#. translators: %s: Replacement function name
+#. translators: %s: Replacement template file name
+#: inc/deprecation.php:47
+#: inc/deprecation.php:168
+#, php-format
+msgid "Use %s instead."
+msgstr ""
+
+#. translators: 1: Argument name, 2: Function name, 3: Version
+#: inc/deprecation.php:130
+#, php-format
+msgid "The %1$s argument for %2$s is deprecated since version %3$s."
+msgstr ""
+
+#. translators: 1: Template file name, 2: Version
+#: inc/deprecation.php:161
+#, php-format
+msgid "Template %1$s is deprecated since version %2$s."
+msgstr ""
+
+#: inc/template-functions.php:73
+msgid "Primary"
+msgstr ""
+
+#: inc/template-functions.php:78
+msgid "Secondary"
+msgstr ""
+
+#: inc/template-functions.php:83
+msgid "Background"
+msgstr ""
+
+#: inc/template-functions.php:88
+msgid "Foreground"
+msgstr ""
+
+#: patterns/404-content.php:3
+msgctxt "Pattern title"
+msgid "404 Page Content"
+msgstr ""
+
+#: patterns/404-content.php:5
+msgctxt "Pattern description"
+msgid "Content displayed when a page is not found, includes search and recent posts."
+msgstr ""
+
+#: patterns/404-content.php:16
+msgid "Page Not Found"
+msgstr ""
+
+#: patterns/404-content.php:17
+msgid "Sorry, the page you are looking for could not be found. Try searching for it below or browse our recent posts."
+msgstr ""
+
+#: patterns/404-content.php:18
+#: patterns/magazine-archive-hero.php:29
+#: patterns/no-search-results.php:17
+#: patterns/sidebar.php:18
+msgid "Search"
+msgstr ""
+
+#: patterns/404-content.php:19
+msgid "Search the site..."
+msgstr ""
+
+#: patterns/404-content.php:20
+#: patterns/sidebar.php:25
+msgid "Recent Posts"
+msgstr ""
+
+#: patterns/404-content.php:21
+msgid "Go to Homepage"
+msgstr ""
+
+#: patterns/404-content.php:22
+msgid "No posts available."
+msgstr ""
+
+#: patterns/archive-header.php:3
+msgctxt "Pattern title"
+msgid "Archive Header"
+msgstr ""
+
+#: patterns/archive-header.php:5
+msgctxt "Pattern description"
+msgid "Header section for archive pages with title and description."
+msgstr ""
+
+#: patterns/author-header.php:3
+msgctxt "Pattern title"
+msgid "Author Header"
+msgstr ""
+
+#: patterns/author-header.php:5
+msgctxt "Pattern description"
+msgid "Header section for author archive pages with avatar and biography."
+msgstr ""
+
+#: patterns/call-to-action.php:3
+msgctxt "Pattern title"
+msgid "Call to Action"
+msgstr ""
+
+#: patterns/call-to-action.php:5
+msgctxt "Pattern description"
+msgid "A prominent call-to-action section with heading, description, and button."
+msgstr ""
+
+#: patterns/call-to-action.php:15
+msgid "Ready to Get Started?"
+msgstr ""
+
+#: patterns/call-to-action.php:16
+msgid "Join thousands of satisfied customers who have already taken the first step. Start your journey today."
+msgstr ""
+
+#: patterns/call-to-action.php:17
+msgid "Get Started Now"
+msgstr ""
+
+#: patterns/collection-card.php:3
+msgctxt "Pattern title"
+msgid "Collection Card"
+msgstr ""
+
+#: patterns/collection-card.php:5
+msgctxt "Pattern description"
+msgid "Collection card with featured image, CPD badge, title, progress bar, course count, journal logo, excerpt, and brand outline button."
+msgstr ""
+
+#: patterns/collection-card.php:15
+#: patterns/cpd-card.php:16
+#: patterns/webinar-card.php:17
+msgid "2 points"
+msgstr ""
+
+#: patterns/collection-card.php:16
+msgid "Start Collection"
+msgstr ""
+
+#: patterns/collection-card.php:18
+#: patterns/cpd-card.php:19
+#: patterns/hero-card-cpd.php:17
+#: patterns/hero-card-magazine.php:17
+#: patterns/hero-card-post.php:17
+#: patterns/hero-card-webinar.php:17
+#: patterns/post-card.php:19
+#: patterns/webinar-card.php:20
+msgid "Journal logo"
+msgstr ""
+
+#. translators: %d: number of courses
+#: patterns/collection-card.php:22
+#, php-format
+msgid "%d course"
+msgid_plural "%d courses"
+msgstr[0] ""
+msgstr[1] ""
+
+#: patterns/collection-card.php:38
+#, php-format
+msgid "%d%% complete"
+msgstr ""
+
+#: patterns/comments.php:3
+msgctxt "Pattern title"
+msgid "Comments"
+msgstr ""
+
+#: patterns/comments.php:7
+msgctxt "Pattern description"
+msgid "Comments section with form and list."
+msgstr ""
+
+#: patterns/comments.php:14
+msgid "Comments"
+msgstr ""
+
+#: patterns/course-card-lifterlms.php:3
+msgctxt "Pattern title"
+msgid "LifterLMS Course Card"
+msgstr ""
+
+#: patterns/course-card-lifterlms.php:5
+msgctxt "Pattern description"
+msgid "Display a LifterLMS course with subtitle, progress, and enrollment button."
+msgstr ""
+
+#: patterns/course-card-lifterlms.php:42
+msgid "12 Lessons"
+msgstr ""
+
+#: patterns/course-card-lifterlms.php:46
+msgid "6 Hours"
+msgstr ""
+
+#: patterns/course-card-lifterlms.php:54
+msgid "Enroll Now"
+msgstr ""
+
+#: patterns/cpd-card.php:3
+msgctxt "Pattern title"
+msgid "CPD Activity Card"
+msgstr ""
+
+#: patterns/cpd-card.php:5
+msgctxt "Pattern description"
+msgid "A card for CPD activity posts with featured image, points badge, category, title, date, journal logo, excerpt, and CTA button."
+msgstr ""
+
+#: patterns/cpd-card.php:17
+msgid "View CPD activity"
+msgstr ""
+
+#: patterns/cpd-tracker-hero.php:3
+msgctxt "Pattern title"
+msgid "CPD Tracker Hero"
+msgstr ""
+
+#: patterns/cpd-tracker-hero.php:5
+msgctxt "Pattern description"
+msgid "Hero section with CPD points tracking and progress visualization for medical professionals."
+msgstr ""
+
+#: patterns/cpd-tracker-hero.php:26
+msgid "Track Your CPD Journey"
+msgstr ""
+
+#: patterns/cpd-tracker-hero.php:30
+msgid "Access accredited webinars, courses, and digital resources. Earn CPD points and stay current with the latest medical advances."
+msgstr ""
+
+#: patterns/cpd-tracker-hero.php:36
+msgid "Browse Webinars"
+msgstr ""
+
+#: patterns/cpd-tracker-hero.php:40
+msgid "View Courses"
+msgstr ""
+
+#: patterns/cpd-tracker-hero.php:52
+msgid "Your CPD Progress"
+msgstr ""
+
+#: patterns/cpd-tracker-hero.php:56
+msgid "45 / 50"
+msgstr ""
+
+#: patterns/cpd-tracker-hero.php:60
+msgid "CPD Points Earned"
+msgstr ""
+
+#: patterns/cpd-tracker-hero.php:68
+msgid "90% Complete - Just 5 more points to reach your annual goal!"
+msgstr ""
+
+#: patterns/cpd-tracker-hero.php:74
+msgid "View Dashboard"
+msgstr ""
+
+#: patterns/digital-magazine-card.php:3
+msgctxt "Pattern title"
+msgid "Digital Magazine Card"
+msgstr ""
+
+#: patterns/digital-magazine-card.php:5
+msgctxt "Pattern description"
+msgid "Magazine card with cover image that zooms on hover, title, excerpt, and CTA button."
+msgstr ""
+
+#: patterns/digital-magazine-card.php:17
+msgid "Read Magazine"
+msgstr ""
+
+#: patterns/features.php:3
+msgctxt "Pattern title"
+msgid "Features Grid"
+msgstr ""
+
+#: patterns/features.php:5
+msgctxt "Pattern description"
+msgid "A three-column grid showcasing features or services with titles and descriptions."
+msgstr ""
+
+#: patterns/features.php:15
+msgid "Our Features"
+msgstr ""
+
+#: patterns/features.php:16
+msgid "Discover what makes us different and why customers choose us."
+msgstr ""
+
+#: patterns/features.php:17
+msgid "Fast Performance"
+msgstr ""
+
+#: patterns/features.php:18
+msgid "Optimized for speed and efficiency, delivering the best experience for your users."
+msgstr ""
+
+#: patterns/features.php:19
+msgid "Easy to Use"
+msgstr ""
+
+#: patterns/features.php:20
+msgid "Intuitive design and simple setup process to get you started quickly."
+msgstr ""
+
+#: patterns/features.php:21
+msgid "Reliable Support"
+msgstr ""
+
+#: patterns/features.php:22
+msgid "Our dedicated support team is here to help you every step of the way."
+msgstr ""
+
+#: patterns/footer.php:3
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr ""
+
+#: patterns/footer.php:5
+msgctxt "Pattern description"
+msgid "Site footer with logo, tagline, three navigation columns, social icons, and copyright bar."
+msgstr ""
+
+#: patterns/footer.php:16
+msgid "Connecting healthcare professionals with trusted CPD, research, and clinical news."
+msgstr ""
+
+#: patterns/footer.php:17
+msgid "Platform"
+msgstr ""
+
+#: patterns/footer.php:18
+msgid "Publications"
+msgstr ""
+
+#: patterns/footer.php:19
+msgid "Support"
+msgstr ""
+
+#: patterns/footer.php:20
+msgid "Privacy policy"
+msgstr ""
+
+#: patterns/footer.php:21
+msgid "Terms &amp; conditions"
+msgstr ""
+
+#. translators: %s: current year
+#: patterns/footer.php:24
+#, php-format
+msgid "© %s MedicalAcademic. All rights reserved."
+msgstr ""
+
+#: patterns/footer.php:46
+msgid "Social media links"
+msgstr ""
+
+#: patterns/header.php:3
+msgctxt "Pattern title"
+msgid "Header"
+msgstr ""
+
+#: patterns/header.php:5
+msgctxt "Pattern description"
+msgid "Site header with top bar (Publications dropdown, Login, Register), main bar (logo, navigation, search)."
+msgstr ""
+
+#: patterns/header.php:16
+#: patterns/hero-home.php:19
+msgid "Login"
+msgstr ""
+
+#: patterns/header.php:17
+msgid "Register"
+msgstr ""
+
+#: patterns/hero-card-cpd.php:3
+msgctxt "Pattern title"
+msgid "Hero Card — CPD Activity"
+msgstr ""
+
+#: patterns/hero-card-cpd.php:5
+msgctxt "Pattern description"
+msgid "Horizontal hero card for CPD activities with square image, post-type label, journal logo, title, and date."
+msgstr ""
+
+#: patterns/hero-card-cpd.php:15
+msgid "CPD Activity"
+msgstr ""
+
+#: patterns/hero-card-magazine.php:3
+msgctxt "Pattern title"
+msgid "Hero Card — Magazine"
+msgstr ""
+
+#: patterns/hero-card-magazine.php:5
+msgctxt "Pattern description"
+msgid "Horizontal hero card for digital magazines with square image, post-type label, journal logo, title, and date."
+msgstr ""
+
+#: patterns/hero-card-magazine.php:15
+msgid "Digital Magazine"
+msgstr ""
+
+#: patterns/hero-card-post.php:3
+msgctxt "Pattern title"
+msgid "Hero Card — Post"
+msgstr ""
+
+#: patterns/hero-card-post.php:5
+msgctxt "Pattern description"
+msgid "Horizontal hero card for posts with square image, post-type label, journal logo, title, and date."
+msgstr ""
+
+#: patterns/hero-card-post.php:15
+msgid "Latest Article"
+msgstr ""
+
+#: patterns/hero-card-webinar.php:3
+msgctxt "Pattern title"
+msgid "Hero Card — Webinar"
+msgstr ""
+
+#: patterns/hero-card-webinar.php:5
+msgctxt "Pattern description"
+msgid "Horizontal hero card for webinars with square image, post-type label, journal logo, title, date icon, and time icon."
+msgstr ""
+
+#: patterns/hero-card-webinar.php:15
+msgid "Upcoming Webinar"
+msgstr ""
+
+#: patterns/hero-card-webinar.php:18
+msgid "18:00 GMT"
+msgstr ""
+
+#: patterns/hero-home.php:3
+msgctxt "Pattern title"
+msgid "Hero — Home"
+msgstr ""
+
+#: patterns/hero-home.php:5
+msgctxt "Pattern description"
+msgid "Full-width home page hero with headline, subtitle, CTA buttons on the left, and staggered hero cards on the right."
+msgstr ""
+
+#: patterns/hero-home.php:15
+msgid "CPD, clinical insights, and trusted medical publishing"
+msgstr ""
+
+#: patterns/hero-home.php:16
+msgid "– in one place"
+msgstr ""
+
+#: patterns/hero-home.php:17
+msgid "Join thousands of healthcare professionals accessing free CPD, expert-led webinars, latest research, supplements, and digital magazines."
+msgstr ""
+
+#: patterns/hero-home.php:18
+msgid "Register for free"
+msgstr ""
+
+#: patterns/hero-home.php:20
+msgid "For registered healthcare professionals"
+msgstr ""
+
+#: patterns/hero.php:3
+msgctxt "Pattern title"
+msgid "Hero Section"
+msgstr ""
+
+#: patterns/hero.php:5
+msgctxt "Pattern description"
+msgid "A full-width hero section with background image, title, description, and call-to-action buttons."
+msgstr ""
+
+#: patterns/hero.php:15
+msgid "Welcome to Our Site"
+msgstr ""
+
+#: patterns/hero.php:16
+msgid "Discover amazing content and explore what we have to offer. Start your journey today."
+msgstr ""
+
+#: patterns/hero.php:17
+msgid "Get Started"
+msgstr ""
+
+#: patterns/hero.php:18
+msgid "Learn More"
+msgstr ""
+
+#: patterns/home-cpd.php:3
+msgctxt "Pattern title"
+msgid "Home CPD Section"
+msgstr ""
+
+#: patterns/home-cpd.php:5
+msgctxt "Pattern description"
+msgid "Home page CPD activities section with section header and a three-column query loop of CPD activity cards."
+msgstr ""
+
+#: patterns/home-stats.php:3
+msgctxt "Pattern title"
+msgid "Home Stats"
+msgstr ""
+
+#: patterns/home-stats.php:5
+msgctxt "Pattern description"
+msgid "A four-column stats counter bar displaying key metrics with large numbers and labels."
+msgstr ""
+
+#: patterns/home-stats.php:15
+msgid "120+"
+msgstr ""
+
+#: patterns/home-stats.php:16
+msgid "CPD activities"
+msgstr ""
+
+#: patterns/home-stats.php:17
+msgid "30+"
+msgstr ""
+
+#: patterns/home-stats.php:18
+msgid "Upcoming webinars"
+msgstr ""
+
+#: patterns/home-stats.php:19
+msgid "15"
+msgstr ""
+
+#: patterns/home-stats.php:20
+msgid "Digital magazines"
+msgstr ""
+
+#: patterns/home-stats.php:21
+msgid "200+"
+msgstr ""
+
+#: patterns/home-stats.php:22
+msgid "Research papers"
+msgstr ""
+
+#: patterns/magazine-archive-hero.php:3
+msgctxt "Pattern title"
+msgid "Digital Magazine Archive Hero"
+msgstr ""
+
+#: patterns/magazine-archive-hero.php:5
+msgctxt "Pattern description"
+msgid "Hero section for digital magazine archive with search and filtering capabilities."
+msgstr ""
+
+#: patterns/magazine-archive-hero.php:22
+msgid "Digital Magazine Archive"
+msgstr ""
+
+#: patterns/magazine-archive-hero.php:26
+msgid "Access our complete collection of medical journals and publications. Stay informed with the latest research and clinical insights."
+msgstr ""
+
+#: patterns/magazine-archive-hero.php:29
+msgid "Search magazines"
+msgstr ""
+
+#: patterns/magazine-archive-hero.php:29
+msgid "Search by issue, topic, or publication date..."
+msgstr ""
+
+#: patterns/magazine-archive-hero.php:34
+msgid "Filter by:"
+msgstr ""
+
+#: patterns/magazine-archive-hero.php:38
+msgid "Latest Issues"
+msgstr ""
+
+#: patterns/magazine-archive-hero.php:42
+msgid "2025"
+msgstr ""
+
+#: patterns/magazine-archive-hero.php:46
+msgid "2024"
+msgstr ""
+
+#: patterns/magazine-archive-hero.php:50
+msgid "All Archives"
+msgstr ""
+
+#: patterns/no-search-results.php:3
+msgctxt "Pattern title"
+msgid "No Search Results"
+msgstr ""
+
+#: patterns/no-search-results.php:5
+msgctxt "Pattern description"
+msgid "Content displayed when no search results are found."
+msgstr ""
+
+#: patterns/no-search-results.php:15
+msgid "Nothing Found"
+msgstr ""
+
+#: patterns/no-search-results.php:16
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr ""
+
+#: patterns/no-search-results.php:18
+msgid "Search..."
+msgstr ""
+
+#: patterns/no-search-results.php:21
+msgid "No search results"
+msgstr ""
+
+#: patterns/pagination.php:3
+msgctxt "Pattern title"
+msgid "Pagination"
+msgstr ""
+
+#: patterns/pagination.php:5
+msgctxt "Pattern description"
+msgid "Query pagination with previous, numbers, and next links."
+msgstr ""
+
+#: patterns/pagination.php:16
+#: patterns/query-posts-grid.php:17
+#: patterns/query-posts-list.php:17
+msgid "Previous"
+msgstr ""
+
+#: patterns/pagination.php:17
+#: patterns/query-posts-grid.php:18
+#: patterns/query-posts-list.php:18
+msgid "Next"
+msgstr ""
+
+#: patterns/post-card.php:3
+msgctxt "Pattern title"
+msgid "Post Card"
+msgstr ""
+
+#: patterns/post-card.php:5
+msgctxt "Pattern description"
+msgid "Post card with featured image, badge overlay, category, title, date with journal logo, excerpt, and brand outline button."
+msgstr ""
+
+#: patterns/post-card.php:16
+msgid "tag"
+msgstr ""
+
+#: patterns/post-card.php:17
+msgid "Read more"
+msgstr ""
+
+#: patterns/post-meta.php:3
+msgctxt "Pattern title"
+msgid "Post Meta"
+msgstr ""
+
+#: patterns/post-meta.php:5
+msgctxt "Pattern description"
+msgid "Post metadata including author, date, categories, and tags."
+msgstr ""
+
+#: patterns/post-meta.php:16
+#: patterns/query-posts-list.php:31
+#: patterns/single-post-content.php:21
+msgid "Post metadata"
+msgstr ""
+
+#: patterns/post-meta.php:17
+msgid "By"
+msgstr ""
+
+#: patterns/product-showcase-woocommerce.php:3
+msgctxt "Pattern title"
+msgid "WooCommerce Product Showcase"
+msgstr ""
+
+#: patterns/product-showcase-woocommerce.php:5
+msgctxt "Pattern description"
+msgid "Featured products section with pricing, ratings, and add to cart buttons."
+msgstr ""
+
+#: patterns/product-showcase-woocommerce.php:19
+msgid "Featured Products"
+msgstr ""
+
+#: patterns/product-showcase-woocommerce.php:23
+msgid "Discover our carefully selected medical education resources and learning materials."
+msgstr ""
+
+#: patterns/product-showcase-woocommerce.php:55
+msgid "View All Products"
+msgstr ""
+
+#: patterns/query-posts-grid.php:3
+msgctxt "Pattern title"
+msgid "Posts Grid Query"
+msgstr ""
+
+#: patterns/query-posts-grid.php:5
+msgctxt "Pattern description"
+msgid "A query loop displaying posts in a responsive grid format."
+msgstr ""
+
+#: patterns/query-posts-grid.php:16
+#: patterns/query-posts-list.php:16
+msgid "Continue reading"
+msgstr ""
+
+#: patterns/query-posts-grid.php:19
+#: patterns/query-posts-list.php:19
+msgid "No posts found."
+msgstr ""
+
+#: patterns/query-posts-list.php:3
+msgctxt "Pattern title"
+msgid "Posts List Query"
+msgstr ""
+
+#: patterns/query-posts-list.php:5
+msgctxt "Pattern description"
+msgid "A query loop displaying posts in a list format with title, excerpt, and metadata."
+msgstr ""
+
+#: patterns/section-header.php:3
+msgctxt "Pattern title"
+msgid "Section Header"
+msgstr ""
+
+#: patterns/section-header.php:5
+msgctxt "Pattern description"
+msgid "Section header with icon, title, description, and CTA link. Bottom border divider."
+msgstr ""
+
+#: patterns/section-header.php:15
+msgid "CPD and Webinars"
+msgstr ""
+
+#: patterns/section-header.php:16
+msgid "Earn points and stay updated with expert-led sessions."
+msgstr ""
+
+#: patterns/section-header.php:17
+msgid "View all CPD activities"
+msgstr ""
+
+#: patterns/sidebar.php:3
+msgctxt "Pattern title"
+msgid "Sidebar"
+msgstr ""
+
+#: patterns/sidebar.php:5
+msgctxt "Pattern description"
+msgid "A sidebar with search, recent posts, categories, tags, and archives widgets."
+msgstr ""
+
+#: patterns/sidebar.php:13
+msgid "Blog sidebar"
+msgstr ""
+
+#: patterns/sidebar.php:15
+msgid "Sidebar"
+msgstr ""
+
+#: patterns/sidebar.php:18
+msgid "Search…"
+msgstr ""
+
+#: patterns/sidebar.php:35
+msgid "Categories"
+msgstr ""
+
+#: patterns/sidebar.php:45
+msgid "Tags"
+msgstr ""
+
+#: patterns/sidebar.php:55
+msgid "Archives"
+msgstr ""
+
+#: patterns/single-post-content.php:3
+msgctxt "Pattern title"
+msgid "Single Post Content"
+msgstr ""
+
+#: patterns/single-post-content.php:5
+msgctxt "Pattern description"
+msgid "Content layout for single blog posts with title, meta, content, and tags."
+msgstr ""
+
+#: patterns/single-post-content.php:39
+msgid "Post tags"
+msgstr ""
+
+#: patterns/single-post-content.php:41
+msgid "Tags:"
+msgstr ""
+
+#: patterns/speciality-filter-tabs.php:3
+msgctxt "Pattern title"
+msgid "Speciality Filter Tabs"
+msgstr ""
+
+#: patterns/speciality-filter-tabs.php:5
+msgctxt "Pattern description"
+msgid "Tabbed interface to filter content by medical speciality taxonomy."
+msgstr ""
+
+#: patterns/speciality-filter-tabs.php:18
+msgid "Browse by Speciality"
+msgstr ""
+
+#: patterns/speciality-filter-tabs.php:24
+msgid "All"
+msgstr ""
+
+#: patterns/speciality-filter-tabs.php:28
+msgid "Cardiology"
+msgstr ""
+
+#: patterns/speciality-filter-tabs.php:32
+msgid "Neurology"
+msgstr ""
+
+#: patterns/speciality-filter-tabs.php:36
+msgid "Oncology"
+msgstr ""
+
+#: patterns/speciality-filter-tabs.php:40
+msgid "Pediatrics"
+msgstr ""
+
+#: patterns/speciality-filter-tabs.php:44
+msgid "Surgery"
+msgstr ""
+
+#: patterns/testimonials.php:3
+msgctxt "Pattern title"
+msgid "Testimonials"
+msgstr ""
+
+#: patterns/testimonials.php:5
+msgctxt "Pattern description"
+msgid "A three-column grid of customer testimonials with quotes and attribution."
+msgstr ""
+
+#: patterns/testimonials.php:15
+msgid "What Our Customers Say"
+msgstr ""
+
+#: patterns/testimonials.php:17
+msgid "\"This product has completely transformed how we work. The efficiency gains have been incredible and the support team is always there when we need them.\""
+msgstr ""
+
+#: patterns/testimonials.php:18
+msgid "Jane Smith"
+msgstr ""
+
+#: patterns/testimonials.php:19
+msgid "CEO, Tech Company"
+msgstr ""
+
+#: patterns/testimonials.php:21
+msgid "\"I was skeptical at first, but after just one month of use, I became a believer. The results speak for themselves.\""
+msgstr ""
+
+#: patterns/testimonials.php:22
+msgid "John Doe"
+msgstr ""
+
+#: patterns/testimonials.php:23
+msgid "Marketing Director"
+msgstr ""
+
+#: patterns/testimonials.php:25
+msgid "\"Outstanding quality and exceptional customer service. This is exactly what we were looking for to take our business to the next level.\""
+msgstr ""
+
+#: patterns/testimonials.php:26
+msgid "Sarah Johnson"
+msgstr ""
+
+#: patterns/testimonials.php:27
+msgid "Small Business Owner"
+msgstr ""
+
+#: patterns/webinar-card.php:3
+msgctxt "Pattern title"
+msgid "Webinar Card"
+msgstr ""
+
+#: patterns/webinar-card.php:5
+msgctxt "Pattern description"
+msgid "Webinar card with featured image, CPD badge overlay, category, title, date with icon, journal logo, excerpt, and CTA button."
+msgstr ""
+
+#: patterns/webinar-card.php:18
+msgid "View Webinar"
+msgstr ""
+
+#: patterns/webinar-grid-query.php:3
+msgctxt "Pattern title"
+msgid "Webinar Grid Query"
+msgstr ""
+
+#: patterns/webinar-grid-query.php:5
+msgctxt "Pattern description"
+msgid "A query loop displaying webinars in a responsive grid layout with filtering options."
+msgstr ""
+
+#: patterns/webinar-grid-query.php:19
+msgid "Upcoming Webinars & Events"
+msgstr ""
+
+#: patterns/webinar-grid-query.php:46
+msgid "Register Now"
+msgstr ""
+
+#: patterns/webinar-grid-query.php:62
+msgid "No webinars found."
+msgstr ""
+
+#: src/js/editor.js:34
+msgid "Medical Academic Settings"
+msgstr ""
+
+#: src/js/editor.js:39
+msgid "Theme Options"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Base"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Contrast"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Neutral 100"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Neutral 200"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Neutral 300"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Neutral 400"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Neutral 500"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Neutral 600"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Neutral 700"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Neutral 800"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Neutral 900"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Cta 100"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Cta 200"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Cta 300"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Cta 400"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Cta 500"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Cta 600"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Cta 700"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Cta 800"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Cta 900"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Brand 100"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Brand 200"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Brand 300"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Brand 400"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Brand 500"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Brand 600"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Brand 700"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Brand 800"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Brand 900"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Accent 100"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Accent 200"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Accent 300"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Accent 400"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Accent 500"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Accent 600"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Accent 700"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Accent 800"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Accent 900"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Information Foreground"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Success Foreground"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Warning Foreground"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Warning Background"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Error Foreground"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Error Background"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Success Background"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Information Background"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Focus Foreground"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/saoj.json
+#: styles/sf.json
+msgctxt "Color name"
+msgid "Focus Background"
+msgstr ""
+
+#: theme.json
+msgctxt "Aspect ratio name"
+msgid "Card Image"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XXS"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XS"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "S"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "M"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "L"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XL"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XXL"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XXXL"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XXXXL"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Giant"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Colossal"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Tiny"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Base"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "X-Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Gigantic"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Colossal"
+msgstr ""
+
+#: theme.json
+#: styles/mc-dark.json
+#: styles/mc.json
+msgctxt "Font family name"
+msgid "Montserrat"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Ubuntu"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Tiny"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Base"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "X-Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "none"
+msgstr ""
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "small"
+msgstr ""
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "large"
+msgstr ""
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "x-large"
+msgstr ""
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "round"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Vertical site header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header with large title"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer Columns"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer Newsletter"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page No Title"
+msgstr ""
+
+#: styles/blocks/button/accent-outline-base.json
+msgctxt "Style variation name"
+msgid "Accent Outline Base"
+msgstr ""
+
+#: styles/blocks/button/accent-outline-base.json
+msgctxt "Style variation description"
+msgid "Use for light-touch accent actions where outline emphasis is preferred."
+msgstr ""
+
+#: styles/blocks/button/accent-outline-medium.json
+msgctxt "Style variation name"
+msgid "Accent Outline Medium"
+msgstr ""
+
+#: styles/blocks/button/accent-outline-medium.json
+msgctxt "Style variation description"
+msgid "Use for medium-size light-touch accent actions where outline emphasis is preferred."
+msgstr ""
+
+#: styles/blocks/button/accent-outline-small.json
+msgctxt "Style variation name"
+msgid "Accent Outline Small"
+msgstr ""
+
+#: styles/blocks/button/accent-outline-small.json
+msgctxt "Style variation description"
+msgid "Use for compact light-touch accent actions where outline emphasis is preferred."
+msgstr ""
+
+#: styles/blocks/button/accent-solid-base.json
+msgctxt "Style variation name"
+msgid "Accent Solid Base"
+msgstr ""
+
+#: styles/blocks/button/accent-solid-base.json
+msgctxt "Style variation description"
+msgid "Use for contextual actions that should stand out without becoming the primary CTA."
+msgstr ""
+
+#: styles/blocks/button/accent-solid-medium.json
+msgctxt "Style variation name"
+msgid "Accent Solid Medium"
+msgstr ""
+
+#: styles/blocks/button/accent-solid-medium.json
+msgctxt "Style variation description"
+msgid "Use for medium-size contextual actions that should stand out without becoming the primary CTA."
+msgstr ""
+
+#: styles/blocks/button/accent-solid-small.json
+msgctxt "Style variation name"
+msgid "Accent Solid Small"
+msgstr ""
+
+#: styles/blocks/button/accent-solid-small.json
+msgctxt "Style variation description"
+msgid "Use for compact contextual accent actions that should stand out without becoming primary."
+msgstr ""
+
+#: styles/blocks/button/brand-outline-base.json
+msgctxt "Style variation name"
+msgid "Brand Outline Base"
+msgstr ""
+
+#: styles/blocks/button/brand-outline-base.json
+msgctxt "Style variation description"
+msgid "Use for supporting brand-aligned actions with lighter emphasis than Brand Solid."
+msgstr ""
+
+#: styles/blocks/button/brand-outline-medium.json
+msgctxt "Style variation name"
+msgid "Brand Outline Medium"
+msgstr ""
+
+#: styles/blocks/button/brand-outline-medium.json
+msgctxt "Style variation description"
+msgid "Use for medium-size supporting brand actions with lighter emphasis than Brand Solid."
+msgstr ""
+
+#: styles/blocks/button/brand-outline-small.json
+msgctxt "Style variation name"
+msgid "Brand Outline Small"
+msgstr ""
+
+#: styles/blocks/button/brand-outline-small.json
+msgctxt "Style variation description"
+msgid "Use for compact brand-aligned supporting actions with lighter emphasis."
+msgstr ""
+
+#: styles/blocks/button/brand-solid-base.json
+msgctxt "Style variation name"
+msgid "Brand Solid Base"
+msgstr ""
+
+#: styles/blocks/button/brand-solid-base.json
+msgctxt "Style variation description"
+msgid "Use for strong on-brand actions without overtaking the primary CTA."
+msgstr ""
+
+#: styles/blocks/button/brand-solid-medium.json
+msgctxt "Style variation name"
+msgid "Brand Solid Medium"
+msgstr ""
+
+#: styles/blocks/button/brand-solid-medium.json
+msgctxt "Style variation description"
+msgid "Use for medium-size strong on-brand actions without overtaking the primary CTA."
+msgstr ""
+
+#: styles/blocks/button/brand-solid-small.json
+msgctxt "Style variation name"
+msgid "Brand Solid Small"
+msgstr ""
+
+#: styles/blocks/button/brand-solid-small.json
+msgctxt "Style variation description"
+msgid "Use for compact strong brand actions that should remain secondary to CTA."
+msgstr ""
+
+#: styles/blocks/button/cta-outline-base.json
+msgctxt "Style variation name"
+msgid "CTA Outline Base"
+msgstr ""
+
+#: styles/blocks/button/cta-outline-base.json
+msgctxt "Style variation description"
+msgid "Use for secondary call-to-action buttons that support the primary CTA."
+msgstr ""
+
+#: styles/blocks/button/cta-outline-medium.json
+msgctxt "Style variation name"
+msgid "CTA Outline Medium"
+msgstr ""
+
+#: styles/blocks/button/cta-outline-medium.json
+msgctxt "Style variation description"
+msgid "Use for medium-size secondary CTA actions that support the primary CTA."
+msgstr ""
+
+#: styles/blocks/button/cta-outline-small.json
+msgctxt "Style variation name"
+msgid "CTA Outline Small"
+msgstr ""
+
+#: styles/blocks/button/cta-outline-small.json
+msgctxt "Style variation description"
+msgid "Use for compact secondary CTA actions supporting the primary action."
+msgstr ""
+
+#: styles/blocks/button/cta-solid-base.json
+msgctxt "Style variation name"
+msgid "CTA Solid Base"
+msgstr ""
+
+#: styles/blocks/button/cta-solid-base.json
+msgctxt "Style variation description"
+msgid "Use for the primary action on a page or key component. Visually prominent and typically singular per view."
+msgstr ""
+
+#: styles/blocks/button/cta-solid-medium.json
+msgctxt "Style variation name"
+msgid "CTA Solid Medium"
+msgstr ""
+
+#: styles/blocks/button/cta-solid-medium.json
+msgctxt "Style variation description"
+msgid "Use for medium-size primary actions where CTA prominence is required."
+msgstr ""
+
+#: styles/blocks/button/cta-solid-small.json
+msgctxt "Style variation name"
+msgid "CTA Solid Small"
+msgstr ""
+
+#: styles/blocks/button/cta-solid-small.json
+msgctxt "Style variation description"
+msgid "Use for compact primary actions where CTA prominence is required."
+msgstr ""
+
+#: styles/blocks/button/disabled-base.json
+msgctxt "Style variation name"
+msgid "Disabled Base"
+msgstr ""
+
+#: styles/blocks/button/disabled-base.json
+msgctxt "Style variation description"
+msgid "Use for unavailable actions with a non-interactive visual treatment."
+msgstr ""
+
+#: styles/blocks/button/disabled-medium.json
+msgctxt "Style variation name"
+msgid "Disabled Medium"
+msgstr ""
+
+#: styles/blocks/button/disabled-medium.json
+msgctxt "Style variation description"
+msgid "Use for medium-size unavailable actions with a non-interactive visual treatment."
+msgstr ""
+
+#: styles/blocks/button/disabled-small.json
+msgctxt "Style variation name"
+msgid "Disabled Small"
+msgstr ""
+
+#: styles/blocks/button/disabled-small.json
+msgctxt "Style variation description"
+msgid "Use for compact unavailable actions with non-interactive visual treatment."
+msgstr ""
+
+#: styles/blocks/heading/brand-link-h3.json
+msgctxt "Style variation name"
+msgid "Brand Link H3"
+msgstr ""
+
+#: styles/blocks/heading/brand-link-h3.json
+msgctxt "Style variation description"
+msgid "H3 heading styled as a Brand link. Default text is contrast, hover and active states change to Brand cyan."
+msgstr ""
+
+#: styles/blocks/heading/brand-link-h4.json
+msgctxt "Style variation name"
+msgid "Brand Link H4"
+msgstr ""
+
+#: styles/blocks/heading/brand-link-h4.json
+msgctxt "Style variation description"
+msgid "H4 heading styled as a Brand link. Default text is contrast, hover and active states change to Brand cyan."
+msgstr ""
+
+#: styles/blocks/heading/brand-link-h5.json
+msgctxt "Style variation name"
+msgid "Brand Link H5"
+msgstr ""
+
+#: styles/blocks/heading/brand-link-h5.json
+msgctxt "Style variation description"
+msgid "H5 heading styled as a Brand link. Default text is contrast, hover and active states change to Brand cyan."
+msgstr ""
+
+#: styles/blocks/heading/brand-link-h6.json
+msgctxt "Style variation name"
+msgid "Brand Link H6"
+msgstr ""
+
+#: styles/blocks/heading/brand-link-h6.json
+msgctxt "Style variation description"
+msgid "H6 heading styled as a Brand link with uppercase text. Default text is contrast, hover and active states change to Brand cyan."
+msgstr ""
+
+#: styles/blocks/heading/cta-link-h3.json
+msgctxt "Style variation name"
+msgid "CTA Link H3"
+msgstr ""
+
+#: styles/blocks/heading/cta-link-h3.json
+msgctxt "Style variation description"
+msgid "H3 heading styled as a CTA link. Default text is contrast, hover and active states change to CTA orange."
+msgstr ""
+
+#: styles/blocks/heading/cta-link-h4.json
+msgctxt "Style variation name"
+msgid "CTA Link H4"
+msgstr ""
+
+#: styles/blocks/heading/cta-link-h4.json
+msgctxt "Style variation description"
+msgid "H4 heading styled as a CTA link. Default text is contrast, hover and active states change to CTA orange."
+msgstr ""
+
+#: styles/blocks/heading/cta-link-h5.json
+msgctxt "Style variation name"
+msgid "CTA Link H5"
+msgstr ""
+
+#: styles/blocks/heading/cta-link-h5.json
+msgctxt "Style variation description"
+msgid "H5 heading styled as a CTA link. Default text is contrast, hover and active states change to CTA orange."
+msgstr ""
+
+#: styles/blocks/heading/cta-link-h6.json
+msgctxt "Style variation name"
+msgid "CTA Link H6"
+msgstr ""
+
+#: styles/blocks/heading/cta-link-h6.json
+msgctxt "Style variation description"
+msgid "H6 heading styled as a CTA link with uppercase text. Default text is contrast, hover and active states change to CTA orange."
+msgstr ""
+
+#: styles/blocks/navigation/footer-nav.json
+msgctxt "Style variation name"
+msgid "Footer Nav"
+msgstr ""
+
+#: styles/blocks/navigation/footer-nav.json
+msgctxt "Style variation description"
+msgid "Footer navigation link list. Neutral-200 text with semibold weight, hover and focus states change to CTA-500 orange."
+msgstr ""
+
+#: styles/blocks/navigation/header-nav.json
+msgctxt "Style variation name"
+msgid "Header Nav"
+msgstr ""
+
+#: styles/blocks/navigation/header-nav.json
+msgctxt "Style variation description"
+msgid "Main header navigation links. Contrast text with semibold weight, hover and focus states change to CTA-500 orange."
+msgstr ""
+
+#: styles/blocks/paragraph/badge-accent-outline.json
+msgctxt "Style variation name"
+msgid "Badge Accent Outline"
+msgstr ""
+
+#: styles/blocks/paragraph/badge-accent-outline.json
+msgctxt "Style variation description"
+msgid "Small outline Accent badge. Accent teal border and text on white, fills solid on hover."
+msgstr ""
+
+#: styles/blocks/paragraph/badge-accent-solid.json
+msgctxt "Style variation name"
+msgid "Badge Accent Solid"
+msgstr ""
+
+#: styles/blocks/paragraph/badge-accent-solid.json
+msgctxt "Style variation description"
+msgid "Small solid Accent badge. White text on Accent teal background, darkens on hover."
+msgstr ""
+
+#: styles/blocks/paragraph/badge-brand-outline.json
+msgctxt "Style variation name"
+msgid "Badge Brand Outline"
+msgstr ""
+
+#: styles/blocks/paragraph/badge-brand-outline.json
+msgctxt "Style variation description"
+msgid "Small outline Brand badge. Brand teal border and text on white, fills solid on hover."
+msgstr ""
+
+#: styles/blocks/paragraph/badge-brand-solid.json
+msgctxt "Style variation name"
+msgid "Badge Brand Solid"
+msgstr ""
+
+#: styles/blocks/paragraph/badge-brand-solid.json
+msgctxt "Style variation description"
+msgid "Small solid Brand badge. White text on Brand cyan background, darkens on hover."
+msgstr ""
+
+#: styles/blocks/paragraph/badge-cta-outline.json
+msgctxt "Style variation name"
+msgid "Badge CTA Outline"
+msgstr ""
+
+#: styles/blocks/paragraph/badge-cta-outline.json
+msgctxt "Style variation description"
+msgid "Small outline CTA badge. CTA orange border and text on white, fills solid on hover."
+msgstr ""
+
+#: styles/blocks/paragraph/badge-cta-solid.json
+msgctxt "Style variation name"
+msgid "Badge CTA Solid"
+msgstr ""
+
+#: styles/blocks/paragraph/badge-cta-solid.json
+msgctxt "Style variation description"
+msgid "Small solid CTA badge. White text on CTA orange background, darkens on hover."
+msgstr ""
+
+#: styles/blocks/paragraph/badge-white-outline.json
+msgctxt "Style variation name"
+msgid "Badge White Outline"
+msgstr ""
+
+#: styles/blocks/paragraph/badge-white-outline.json
+msgctxt "Style variation description"
+msgid "Small outline white badge. Neutral border and dark text on white, fills neutral on hover."
+msgstr ""
+
+#: styles/blocks/paragraph/badge-white-solid.json
+msgctxt "Style variation name"
+msgid "Badge White Solid"
+msgstr ""
+
+#: styles/blocks/paragraph/badge-white-solid.json
+msgctxt "Style variation description"
+msgid "Small solid white badge. Dark text on white background, lightens to neutral on hover."
+msgstr ""
+
+#: styles/blocks/paragraph/brand-link-base-colour.json
+msgctxt "Style variation name"
+msgid "Brand Link Base Colour"
+msgstr ""
+
+#: styles/blocks/paragraph/brand-link-base-colour.json
+msgctxt "Style variation description"
+msgid "Base paragraph link with Brand colour default. Hover and active states change to Brand cyan."
+msgstr ""
+
+#: styles/blocks/paragraph/brand-link-base.json
+msgctxt "Style variation name"
+msgid "Brand Link Base"
+msgstr ""
+
+#: styles/blocks/paragraph/brand-link-base.json
+msgctxt "Style variation description"
+msgid "Base paragraph styled as a Brand link. Default text is contrast, hover and active states change to Brand cyan."
+msgstr ""
+
+#: styles/blocks/paragraph/brand-link-category-base.json
+msgctxt "Style variation name"
+msgid "Brand Link Category Base"
+msgstr ""
+
+#: styles/blocks/paragraph/brand-link-category-base.json
+msgctxt "Style variation description"
+msgid "Base-size uppercase category link with Brand colour default. Hover and active states change to Brand cyan."
+msgstr ""
+
+#: styles/blocks/paragraph/brand-link-category-tiny.json
+msgctxt "Style variation name"
+msgid "Brand Link Category Tiny"
+msgstr ""
+
+#: styles/blocks/paragraph/brand-link-category-tiny.json
+msgctxt "Style variation description"
+msgid "Tiny-size uppercase category link with Brand colour default. Hover and active states change to Brand cyan."
+msgstr ""
+
+#: styles/blocks/paragraph/brand-link-large.json
+msgctxt "Style variation name"
+msgid "Brand Link Large"
+msgstr ""
+
+#: styles/blocks/paragraph/brand-link-large.json
+msgctxt "Style variation description"
+msgid "Large paragraph styled as a Brand link. Default text is contrast, hover and active states change to Brand cyan."
+msgstr ""
+
+#: styles/blocks/paragraph/brand-link-medium.json
+msgctxt "Style variation name"
+msgid "Brand Link Medium"
+msgstr ""
+
+#: styles/blocks/paragraph/brand-link-medium.json
+msgctxt "Style variation description"
+msgid "Medium paragraph styled as a Brand link. Default text is contrast, hover and active states change to Brand cyan."
+msgstr ""
+
+#: styles/blocks/paragraph/brand-link-small-colour.json
+msgctxt "Style variation name"
+msgid "Brand Link Small Colour"
+msgstr ""
+
+#: styles/blocks/paragraph/brand-link-small-colour.json
+msgctxt "Style variation description"
+msgid "Small paragraph link with Brand colour default. Hover and active states change to Brand cyan."
+msgstr ""
+
+#: styles/blocks/paragraph/brand-link-small.json
+msgctxt "Style variation name"
+msgid "Brand Link Small"
+msgstr ""
+
+#: styles/blocks/paragraph/brand-link-small.json
+msgctxt "Style variation description"
+msgid "Small paragraph styled as a Brand link. Default text is contrast, hover and active states change to Brand cyan."
+msgstr ""
+
+#: styles/blocks/paragraph/brand-link-tiny.json
+msgctxt "Style variation name"
+msgid "Brand Link Tiny"
+msgstr ""
+
+#: styles/blocks/paragraph/brand-link-tiny.json
+msgctxt "Style variation description"
+msgid "Tiny paragraph styled as a Brand link. Default text is contrast, hover and active states change to Brand cyan."
+msgstr ""
+
+#: styles/blocks/paragraph/cta-link-base-colour.json
+msgctxt "Style variation name"
+msgid "CTA Link Base Colour"
+msgstr ""
+
+#: styles/blocks/paragraph/cta-link-base-colour.json
+msgctxt "Style variation description"
+msgid "Base paragraph link with CTA colour default. Hover and active states change to CTA orange."
+msgstr ""
+
+#: styles/blocks/paragraph/cta-link-base.json
+msgctxt "Style variation name"
+msgid "CTA Link Base"
+msgstr ""
+
+#: styles/blocks/paragraph/cta-link-base.json
+msgctxt "Style variation description"
+msgid "Base paragraph styled as a CTA link. Default text is contrast, hover and active states change to CTA orange."
+msgstr ""
+
+#: styles/blocks/paragraph/cta-link-category-base.json
+msgctxt "Style variation name"
+msgid "CTA Link Category Base"
+msgstr ""
+
+#: styles/blocks/paragraph/cta-link-category-base.json
+msgctxt "Style variation description"
+msgid "Base-size uppercase category link with CTA colour default. Hover and active states change to CTA orange."
+msgstr ""
+
+#: styles/blocks/paragraph/cta-link-category-tiny.json
+msgctxt "Style variation name"
+msgid "CTA Link Category Tiny"
+msgstr ""
+
+#: styles/blocks/paragraph/cta-link-category-tiny.json
+msgctxt "Style variation description"
+msgid "Tiny-size uppercase category link with CTA colour default. Hover and active states change to CTA orange."
+msgstr ""
+
+#: styles/blocks/paragraph/cta-link-large.json
+msgctxt "Style variation name"
+msgid "CTA Link Large"
+msgstr ""
+
+#: styles/blocks/paragraph/cta-link-large.json
+msgctxt "Style variation description"
+msgid "Large paragraph styled as a CTA link. Default text is contrast, hover and active states change to CTA orange."
+msgstr ""
+
+#: styles/blocks/paragraph/cta-link-medium.json
+msgctxt "Style variation name"
+msgid "CTA Link Medium"
+msgstr ""
+
+#: styles/blocks/paragraph/cta-link-medium.json
+msgctxt "Style variation description"
+msgid "Medium paragraph styled as a CTA link. Default text is contrast, hover and active states change to CTA orange."
+msgstr ""
+
+#: styles/blocks/paragraph/cta-link-small-colour.json
+msgctxt "Style variation name"
+msgid "CTA Link Small Colour"
+msgstr ""
+
+#: styles/blocks/paragraph/cta-link-small-colour.json
+msgctxt "Style variation description"
+msgid "Small paragraph link with CTA colour default. Hover and active states change to CTA orange."
+msgstr ""
+
+#: styles/blocks/paragraph/cta-link-small.json
+msgctxt "Style variation name"
+msgid "CTA Link Small"
+msgstr ""
+
+#: styles/blocks/paragraph/cta-link-small.json
+msgctxt "Style variation description"
+msgid "Small paragraph styled as a CTA link. Default text is contrast, hover and active states change to CTA orange."
+msgstr ""
+
+#: styles/blocks/paragraph/cta-link-tiny.json
+msgctxt "Style variation name"
+msgid "CTA Link Tiny"
+msgstr ""
+
+#: styles/blocks/paragraph/cta-link-tiny.json
+msgctxt "Style variation description"
+msgid "Tiny paragraph styled as a CTA link. Default text is contrast, hover and active states change to CTA orange."
+msgstr ""
+
+#: styles/blocks/paragraph/cta-register-link.json
+msgctxt "Style variation name"
+msgid "CTA Register Link"
+msgstr ""
+
+#: styles/blocks/paragraph/cta-register-link.json
+msgctxt "Style variation description"
+msgid "CTA-500 orange uppercase link in heading font. Used for the Register action in the header. Hover darkens to CTA-700."
+msgstr ""
+
+#: styles/blocks/post-terms/cta-category-base.json
+msgctxt "Style variation name"
+msgid "CTA Category Base"
+msgstr ""
+
+#: styles/blocks/post-terms/cta-category-base.json
+msgctxt "Style variation description"
+msgid "Post terms styled as CTA category links. Uppercase, CTA dark default color, underline on hover."
+msgstr ""
+
+#: styles/blocks/search/header-search.json
+msgctxt "Style variation name"
+msgid "Header Search"
+msgstr ""
+
+#: styles/blocks/search/header-search.json
+msgctxt "Style variation description"
+msgid "Header search with expandable dropdown panel. Search input has neutral-500 border, border-radius-200, and neutral-700 placeholder text. The toggle button triggers a full-width search bar below the header."
+msgstr ""
+
+#: styles/mc-dark.json
+msgctxt "Style variation name"
+msgid "Medical Chronicle - Dark"
+msgstr ""
+
+#: styles/mc-dark.json
+#: styles/mc.json
+msgctxt "Font family name"
+msgid "Nunito Sans"
+msgstr ""
+
+#: styles/mc.json
+msgctxt "Style variation name"
+msgid "Medical Chronicle"
+msgstr ""
+
+#: styles/pm-dark.json
+msgctxt "Style variation name"
+msgid "Pharmacy Magazine - Dark"
+msgstr ""
+
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/sf.json
+msgctxt "Font family name"
+msgid "Rubik"
+msgstr ""
+
+#: styles/pm-dark.json
+#: styles/pm.json
+#: styles/sf.json
+msgctxt "Font family name"
+msgid "Frank Ruhl Libre"
+msgstr ""
+
+#: styles/pm.json
+msgctxt "Style variation name"
+msgid "Pharmacy Magazine"
+msgstr ""
+
+#: styles/saoj.json
+msgctxt "Style variation name"
+msgid "SA Ophthalmology Journal"
+msgstr ""
+
+#: styles/saoj.json
+msgctxt "Font family name"
+msgid "Roboto Slab"
+msgstr ""
+
+#: styles/saoj.json
+msgctxt "Font family name"
+msgid "Roboto"
+msgstr ""
+
+#: styles/sections/cards/card-base.json
+msgctxt "Style variation name"
+msgid "Card Base"
+msgstr ""
+
+#: styles/sections/cards/card-base.json
+msgctxt "Style variation description"
+msgid "Reusable card shell with white background, light border, rounded corners, and base shadow. Apply to the outermost card group."
+msgstr ""
+
+#: styles/sections/cards/card-hero.json
+msgctxt "Style variation name"
+msgid "Card Hero"
+msgstr ""
+
+#: styles/sections/cards/card-hero.json
+msgctxt "Style variation description"
+msgid "Horizontal hero card with square featured image, post-type label, title, and meta. Neutral-100 background at rest, white on hover."
+msgstr ""
+
+#: styles/sections/cards/card-magazine.json
+msgctxt "Style variation name"
+msgid "Card Magazine"
+msgstr ""
+
+#: styles/sections/cards/card-magazine.json
+msgctxt "Style variation description"
+msgid "Magazine card shell with white background, no border. Image has rounded corners, shadow, and scales up on hover."
+msgstr ""
+
+#: styles/sections/footer/footer-section.json
+msgctxt "Style variation name"
+msgid "Footer Section"
+msgstr ""
+
+#: styles/sections/footer/footer-section.json
+msgctxt "Style variation description"
+msgid "Dark footer section with contrast background, light text, and inherited heading/link styling for footer columns."
+msgstr ""
+
+#: styles/sections/header/header-section.json
+msgctxt "Style variation name"
+msgid "Header Section"
+msgstr ""
+
+#: styles/sections/header/header-section.json
+msgctxt "Style variation description"
+msgid "Site header wrapper. White background, no vertical margins, sticky positioning support."
+msgstr ""
+
+#: styles/sections/headers/section-header.json
+msgctxt "Style variation name"
+msgid "Section Header"
+msgstr ""
+
+#: styles/sections/headers/section-header.json
+msgctxt "Style variation description"
+msgid "Section header with bottom border divider. Heading resized to font-size-500 in heading font at weight 700."
+msgstr ""
+
+#: styles/sections/hero/hero-home.json
+msgctxt "Style variation name"
+msgid "Hero Home"
+msgstr ""
+
+#: styles/sections/hero/hero-home.json
+msgctxt "Style variation description"
+msgid "Home page hero section with white background. Even-positioned hero cards stagger narrower and right-aligned to create a cascading effect."
+msgstr ""
+
+#: styles/sections/home/section-home.json
+msgctxt "Style variation name"
+msgid "Section Home"
+msgstr ""
+
+#: styles/sections/home/section-home.json
+msgctxt "Style variation description"
+msgid "Reusable home page section shell with white background, full-width alignment, vertical padding, and consistent block gap. Apply to any home page content section."
+msgstr ""
+
+#: styles/sections/stats/stats-home.json
+msgctxt "Style variation name"
+msgid "Stats Home"
+msgstr ""
+
+#: styles/sections/stats/stats-home.json
+msgctxt "Style variation description"
+msgid "Home page stats bar with brand-100 background. Child headings use brand-700 and child paragraphs use neutral-700."
+msgstr ""
+
+#: styles/sf.json
+msgctxt "Style variation name"
+msgid "Specialist Forum"
+msgstr ""
