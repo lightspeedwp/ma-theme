@@ -156,8 +156,12 @@ jobs:
 
             - name: Generate JSON translation files
               run: |
-                  npm run makejson
-                  echo "✅ JSON translation files generated"
+                  if compgen -G "languages/*.po" > /dev/null; then
+                    npm run makejson
+                    echo "✅ JSON translation files generated"
+                  else
+                    echo "No .po files in languages/, nothing to convert to JSON"
+                  fi
 
             - name: Update POT file metadata
               run: |

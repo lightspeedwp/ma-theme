@@ -172,6 +172,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Generator no longer copies scaffold build scripts to generated themes, preventing syntax errors
 - Mustache filter syntax `MA_THEME` now correctly transforms to uppercase with underscores (e.g., `MY_THEME_SLUG`)
 
+## [1.0.2] - 2026-12-17
+
+### Fixed
+
+- i18n: `makejson` no longer passes the `--no-purge` flag, which current wp-cli rejects (`unknown --purge parameter`); the i18n workflow only converts `.po` files when they exist.
+- Version alignment to 1.0.2 across `style.css`, `functions.php`, `package.json`, `composer.json`, `README.txt` and `VERSION`.
+
 ## [1.0.1] - 2026-12-17
 
 ### Fixed
