@@ -172,6 +172,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Generator no longer copies scaffold build scripts to generated themes, preventing syntax errors
 - Mustache filter syntax `MA_THEME` now correctly transforms to uppercase with underscores (e.g., `MY_THEME_SLUG`)
 
+## [1.0.1] - 2026-12-17
+
+### Fixed
+
+- CI: repaired the invalid YAML in `ci.yml` and rebuilt the pipeline around lint (JS, CSS, PHP), build and Jest, on Node 26 and PHP 8.3.
+- CI: removed workflows that could never run in this repository (`agent-*`, `block-theme-build-and-e2e`, `code-quality`, `deploy`, `release`, `release-scaffold`).
+- CI: `performance.yml` reduced to a working build and bundle-size check; the `size-limit` budget now uses paths that match the build output and the `@size-limit/file` preset.
+- CI: `theme-json-validate.yml` now validates `theme.json` with ajv against the local schema instead of a deleted script.
+- CI: fixed the inverted `dry_run` boolean guard in `deploy-wporg.yml`.
+- Tooling: `test:js` scripts no longer require the deleted `scripts/localstorage-shim.js`; added a `theme.json` Jest test.
+- Tooling: generated CSS in `src/css` is excluded from Stylelint (the `.scss` sources are still linted).
+- Added a Dependabot configuration for GitHub Actions.
+- Aligned the theme version to 1.0.1 in `style.css`, `functions.php`, `package.json`, `composer.json` and `README.txt`.
+
 ## [1.0.0] - 2025-12-11
 
 ### Added

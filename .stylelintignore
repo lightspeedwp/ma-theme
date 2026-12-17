@@ -1,3 +1,5 @@
+# Compiled CSS generated from src/css/*.scss - the sources are linted instead.
+src/css/*.css
 coverage/
 build/
 vendor/

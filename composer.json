@@ -2,7 +2,7 @@
   "name": "lightspeed/ma-theme",
   "description": "A block based these for the MA society",
   "type": "wordpress-theme",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "GPL-2.0-or-later",
   "authors": [
     {

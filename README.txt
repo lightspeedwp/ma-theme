@@ -4,7 +4,7 @@ Contributors: {{author_username}}
 Requires at least: {{wp_version_min}}
 Tested up to: {{wp_version_max}}
 Requires PHP: {{php_version_min}}
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: {{theme_tags}}
