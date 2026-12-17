@@ -16,11 +16,11 @@ This repository is block theme–first and designed for advanced AI/Copilot/agen
 - See [Main Agent Index](.github/agents/agent.md) for all agent implementations, specs, and usage.
 - Each agent must have both a code file (`.js`, `.py`, etc.) and a spec (`.md`) following the template.
 - The main build agent for block themes is documented in [block-theme-build.agent.md](.github/agents/block-theme-build.agent.md) and implemented in [block-theme-build.agent.js](.github/agents/block-theme-build.agent.js), both referenced by the main agent index and all AI ops files.
-- The build/test/lint workflow is defined in [block-theme-build-and-e2e.yml](.github/workflows/block-theme-build-and-e2e.yml).
+- The build/test/lint workflow is defined in [ci.yml](.github/workflows/ci.yml).
 - All contributors must follow the org [Coding Standards](.github/instructions/coding-standards.instructions.md) and [Linting Standards](.github/instructions/linting.instructions.md).
 - For block theme–specific automation, agents should:
   - Prefer `theme.json` and block components over bespoke code.
-  - Use the [Block Theme Build Agent](.github/agents/block-theme-build.agent.js) and [workflow](.github/workflows/block-theme-build-and-e2e.yml) for all build/lint/test automation.
+  - Use the [Block Theme Build Agent](.github/agents/block-theme-build.agent.js) and [workflow](.github/workflows/ci.yml) for all build/lint/test automation.
   - Use mustache variables for all template and config generation.
   - Validate all JSON and PHP output.
   - Document all agent actions in PRs and commit messages.
@@ -52,7 +52,7 @@ For block theme–specific automation:
 - Validate all JSON and PHP output
 - Document all agent actions in PRs and commit messages
 
-**Build Workflow:** [block-theme-build-and-e2e.yml](.github/workflows/block-theme-build-and-e2e.yml)
+**Build Workflow:** [ci.yml](.github/workflows/ci.yml)
 
 ---
 

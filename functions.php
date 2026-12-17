@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Theme version.
  */
-define( 'MA_THEME_VERSION', '1.0.0' );
+define( 'MA_THEME_VERSION', '1.0.1' );
 
 /**
  * Theme setup.

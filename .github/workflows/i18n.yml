@@ -5,13 +5,13 @@
 # - Automatic POT file generation from PHP and JavaScript
 # - JSON translation file generation for JavaScript
 # - i18n validation and best practices checks
-# - Automated POT file updates on push to main/develop
+# - Automated POT file updates on push to develop
 
 name: Internationalization
 
 on:
     push:
-        branches: [main, develop]
+        branches: [develop]
         paths:
             - '**.php'
             - '**.js'
@@ -21,7 +21,7 @@ on:
             - 'patterns/**'
             - 'package.json'
     pull_request:
-        branches: [main, develop]
+        branches: [develop]
         paths:
             - '**.php'
             - '**.js'
@@ -33,7 +33,6 @@ on:
 
 permissions:
     contents: write
-    pull-requests: write
 
 env:
     TEXT_DOMAIN: 'ma-theme'
@@ -45,23 +44,22 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: Checkout code
-              uses: actions/checkout@v4
+              uses: actions/checkout@v7
 
             - name: Setup Node.js
-              uses: actions/setup-node@v4
+              uses: actions/setup-node@v7
               with:
-                  node-version: '20'
-                  cache: 'npm'
+                  node-version: '26'
 
             - name: Setup PHP
-              uses: shivammathur/setup-php@v2
+              uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
               with:
-                  php-version: '8.1'
+                  php-version: '8.3'
                   tools: composer, wp-cli
 
             - name: Install dependencies
               run: |
-                  npm ci
+                  npm install --no-audit --no-fund
                   composer install --prefer-dist --no-progress
 
             - name: Check for hardcoded strings in templates
@@ -112,24 +110,23 @@ jobs:
         if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
         steps:
             - name: Checkout code
-              uses: actions/checkout@v4
+              uses: actions/checkout@v7
               with:
                   token: ${{ secrets.GITHUB_TOKEN }}
 
             - name: Setup Node.js
-              uses: actions/setup-node@v4
+              uses: actions/setup-node@v7
               with:
-                  node-version: '20'
-                  cache: 'npm'
+                  node-version: '26'
 
             - name: Setup PHP
-              uses: shivammathur/setup-php@v2
+              uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
               with:
-                  php-version: '8.1'
+                  php-version: '8.3'
                   tools: wp-cli
 
             - name: Install dependencies
-              run: npm ci
+              run: npm install --no-audit --no-fund
 
             - name: Create languages directory
               run: mkdir -p languages
@@ -198,7 +195,7 @@ jobs:
                   git push
 
             - name: Upload POT as artifact
-              uses: actions/upload-artifact@v4
+              uses: actions/upload-artifact@v7
               with:
                   name: translation-template
                   path: languages/*.pot
@@ -210,12 +207,12 @@ jobs:
         needs: validate-i18n
         steps:
             - name: Checkout code
-              uses: actions/checkout@v4
+              uses: actions/checkout@v7
 
             - name: Setup PHP
-              uses: shivammathur/setup-php@v2
+              uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
               with:
-                  php-version: '8.1'
+                  php-version: '8.3'
 
             - name: Test load_theme_textdomain call
               run: |

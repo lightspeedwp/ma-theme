@@ -4,7 +4,7 @@ description: CI/CD workflow automation and configuration
 category: Project
 type: Index
 audience: Developers
-date: 2025-12-01
+date: 2026-12-17
 ---
 
 # GitHub Actions Workflows
@@ -15,74 +15,29 @@ This directory contains GitHub Actions workflow definitions for CI/CD automation
 
 | Workflow | Description |
 |----------|-------------|
-| **agent-workflow.yml** | AI agent automation workflow for GitHub Copilot |
-| **block-theme-build-and-e2e.yml** | Build and end-to-end testing workflow |
-| **ci-cd.yml** | Continuous integration and deployment workflow |
-| **code-quality.yml** | Code coverage, bundle analysis, and quality metrics |
-| **deploy-wporg.yml** | WordPress.org theme directory deployment |
-| **release.yml** | Automated release management and changelog generation |
-
-## Purpose
-
-These workflows automate:
-
-- Building theme assets on push/PR
-- Running automated tests (unit, integration, E2E)
-- Code quality checks (linting, formatting)
-- Code coverage collection and reporting (Codecov)
-- Bundle size analysis and tracking
-- Theme version management and releases
-- WordPress.org theme directory deployment
-
-## Workflow Details
-
-### ci-cd.yml
-
-Main CI/CD pipeline running on every push and PR:
-
-- PHP/JS linting and formatting
-- Unit tests (PHPUnit, Jest)
-- E2E tests (Playwright)
-- Theme validation
-
-### code-quality.yml
-
-Code quality metrics and analysis:
-
-- Test coverage with Codecov integration
-- Bundle size analysis with size limits
-- Lint result summaries
-
-### deploy-wporg.yml
-
-WordPress.org theme directory deployment:
-
-- Triggered on GitHub releases
-- SVN sync to WordPress.org
-- Asset and screenshot updates
-
-### release.yml
-
-Automated release management:
-
-- Semantic versioning
-- Changelog generation
-- GitHub release creation
+| **ci.yml** | Lint (JS, CSS, PHP), build and Jest on push/PR to `develop` |
+| **i18n.yml** | POT/JSON translation file generation and i18n validation |
+| **performance.yml** | Build and asset-size report on push/PR to `develop` |
+| **theme-json-validate.yml** | Validates `theme.json` against `.github/schemas/theme.6.9.json` |
+| **deploy-wporg.yml** | WordPress.org theme directory deployment (release/manual) |
 
 ## Triggers
 
 | Trigger | Workflows |
 |---------|-----------|
-| Push to main/develop | ci-cd.yml, code-quality.yml |
-| Pull request | ci-cd.yml, code-quality.yml |
+| Push to develop | ci.yml, i18n.yml, performance.yml |
+| Pull request to develop | ci.yml, performance.yml |
+| Changes to theme.json | theme-json-validate.yml |
 | Release published | deploy-wporg.yml |
-| Manual dispatch | release.yml, agent-workflow.yml |
+| Manual dispatch | deploy-wporg.yml, i18n.yml |
 
 ## Configuration
 
+Lockfiles are not committed in this repository (`.gitignore`), so the workflows use
+`npm install` and do not enable the `npm` cache of `actions/setup-node`.
+
 Required repository secrets:
 
-- `CODECOV_TOKEN` - Codecov upload token
 - `SVN_USERNAME` - WordPress.org SVN username
 - `SVN_PASSWORD` - WordPress.org SVN password
 

@@ -19,8 +19,11 @@ on:
             dry_run:
                 description: 'Perform a dry run without actually deploying'
                 required: false
-                default: 'false'
+                default: false
                 type: boolean
+
+permissions:
+    contents: read
 
 env:
     THEME_SLUG: 'lswp-theme'
@@ -34,7 +37,7 @@ jobs:
             version: ${{ steps.get_version.outputs.version }}
         steps:
             - name: Checkout code
-              uses: actions/checkout@v4
+              uses: actions/checkout@v7
 
             - name: Get version from style.css
               id: get_version
@@ -53,8 +56,9 @@ jobs:
 
             - name: Check release tag matches version
               if: github.event_name == 'release'
+              env:
+                  TAG_VERSION: ${{ github.event.release.tag_name }}
               run: |
-                  TAG_VERSION="${{ github.event.release.tag_name }}"
                   STYLE_VERSION="${{ steps.get_version.outputs.version }}"
                   # Remove 'v' prefix if present
                   TAG_VERSION="${TAG_VERSION#v}"
@@ -69,16 +73,15 @@ jobs:
         needs: validate
         steps:
             - name: Checkout code
-              uses: actions/checkout@v4
+              uses: actions/checkout@v7
 
             - name: Setup Node.js
-              uses: actions/setup-node@v4
+              uses: actions/setup-node@v7
               with:
-                  node-version: '20'
-                  cache: 'npm'
+                  node-version: '26'
 
             - name: Install dependencies
-              run: npm ci
+              run: npm install --no-audit --no-fund
 
             - name: Build theme assets
               run: npm run build
@@ -117,7 +120,7 @@ jobs:
                   rm -rf docs
 
             - name: Upload build artifact
-              uses: actions/upload-artifact@v4
+              uses: actions/upload-artifact@v7
               with:
                   name: theme-build
                   path: .
@@ -130,7 +133,7 @@ jobs:
         environment: wordpress-org
         steps:
             - name: Download build artifact
-              uses: actions/download-artifact@v4
+              uses: actions/download-artifact@v8
               with:
                   name: theme-build
                   path: theme-build
@@ -164,7 +167,7 @@ jobs:
                   svn status | grep -E '^\!' | awk '{print $2}' | xargs -I {} svn delete "{}" 2>/dev/null || true
 
             - name: Display changes (Dry Run)
-              if: inputs.dry_run == 'true'
+              if: ${{ inputs.dry_run }}
               run: |
                   cd svn-repo
                   echo "=== SVN Status ==="
@@ -174,7 +177,7 @@ jobs:
                   svn diff --summarize
 
             - name: Commit to WordPress.org
-              if: inputs.dry_run != 'true'
+              if: ${{ ! inputs.dry_run }}
               env:
                   SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
                   SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}

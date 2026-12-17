@@ -97,4 +97,4 @@ See [docs/INTERNATIONALIZATION.md](docs/INTERNATIONALIZATION.md) for complete i1
 
 ---
 
-**Medical Academic** v1.0.0 | [GPL-2.0-or-later](https://www.gnu.org/licenses/gpl-2.0.html)
+**Medical Academic** v1.0.1 | [GPL-2.0-or-later](https://www.gnu.org/licenses/gpl-2.0.html)

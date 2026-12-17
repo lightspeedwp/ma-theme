@@ -1,30 +1,47 @@
 name: Validate theme.json schema
 
 on:
-    push:
-        paths:
-            - 'theme.json'
-            - 'scripts/validate-theme-json.js'
-            - '.github/schemas/theme.6.9.json'
-            - '.github/workflows/theme-json-validate.yml'
-    pull_request:
-        paths:
-            - 'theme.json'
-            - 'scripts/validate-theme-json.js'
-            - '.github/schemas/theme.6.9.json'
-            - '.github/workflows/theme-json-validate.yml'
+  push:
+    paths:
+      - 'theme.json'
+      - 'package.json'
+      - '.github/schemas/theme.6.9.json'
+      - '.github/workflows/theme-json-validate.yml'
+  pull_request:
+    paths:
+      - 'theme.json'
+      - 'package.json'
+      - '.github/schemas/theme.6.9.json'
+      - '.github/workflows/theme-json-validate.yml'
+
+permissions:
+  contents: read
 
 jobs:
-    validate-theme-json:
-        runs-on: ubuntu-latest
-        steps:
-            - name: Checkout repository
-              uses: actions/checkout@v4
-            - name: Set up Node.js
-              uses: actions/setup-node@v4
-              with:
-                  node-version: '20'
-            - name: Install dependencies
-              run: npm install
-            - name: Validate theme.json against local schema
-              run: node scripts/validate-theme-json.js
+  validate-theme-json:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '26'
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Validate theme.json against local schema
+        run: |
+          node -e "
+          const Ajv = require('ajv');
+          const schema = require('./.github/schemas/theme.6.9.json');
+          const theme = require('./theme.json');
+          const ajv = new Ajv({ allErrors: true });
+          if (!ajv.validate(schema, theme)) {
+            console.error(ajv.errorsText());
+            process.exit(1);
+          }
+          console.log('theme.json is valid against .github/schemas/theme.6.9.json');
+          "
